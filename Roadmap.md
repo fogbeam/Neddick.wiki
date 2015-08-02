@@ -2,7 +2,7 @@
 
 ## Introduction 
 
-For background on the versioning scheme and development process, see: 
+For background on the versioning scheme and development process, see: https://github.com/fogbeam/Fogcutter/wiki/Development-Process
 
 
 ## Details
